@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>InShort - AI Text Summarizer</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<header>
+<h1>InShort</h1>
+<p>AI Text Summarizer</p>
+</header>
+
+<div class="tabs">
+
+<button onclick="showSummarizer()">Summarize</button>
+<button onclick="showHistory()">History</button>
+
+</div>
+
+
+<div id="summarizerSection">
+
+<textarea id="inputText" placeholder="Paste or type your text here..."></textarea>
+
+<p id="wordCount">Words: 0</p>
+
+<button onclick="summarizeText()">Summarize</button>
+
+<h2>Summary</h2>
+
+<div id="summary"></div>
+
+<button onclick="copySummary()">Copy Summary</button>
+
+</div>
+
+
+<div id="historySection" style="display:none">
+
+<h2>Summary History</h2>
+
+<div id="historyList"></div>
+
+<button onclick="clearHistory()">Clear History</button>
+
+</div>
+
+
+<footer>
+Made under Codetech IT Solutions Pvt Ltd
+</footer>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
